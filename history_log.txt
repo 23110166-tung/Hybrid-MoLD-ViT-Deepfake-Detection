@@ -1,0 +1,91 @@
+(mold_gpu) C:\Users\ztung\Downloads\Vision_Transformer_Keras-master\Vision_Transformer_Keras-master>python main_pipline.py
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1781224516.333615   53640 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1781224521.297865   53640 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+📦 [MoLD] Đang nạp tập dữ liệu ảnh từ ổ cứng...
+Found 100000 files belonging to 2 classes.
+I0000 00:00:1781224537.850201   53640 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+Found 20000 files belonging to 2 classes.
+Found 20000 files belonging to 2 classes.
+🚀 [MoLD] Khởi tạo mô hình Hybrid MoLD-ViT...
+🤖 [MoLD] Đang nạp mạng nền trích xuất đặc trưng ảnh thông minh...
+
+🏋️ [START] Kích nổ tiến trình huấn luyện MoLD-ViT bằng GPU Local...
+Epoch 1/10
+←[1m1600/1600←[0m ←[32m━━━━━━━━━━━━━━━━━━━━←[0m←[37m←[0m ←[1m0s←[0m 350ms/step - accuracy: 0.5822 - loss: 0.7719
+Epoch 1: val_loss improved from None to 0.57674, saving model to weights\best_pure_mold.weights.h5
+←[1m1600/1600←[0m ←[32m━━━━━━━━━━━━━━━━━━━━←[0m←[37m←[0m ←[1m21070s←[0m 13s/step - accuracy: 0.6941 - loss: 0.6967 - val_loss: 0.5767 - learning_rate: 2.0000e-05
+Epoch 2/10
+←[1m1600/1600←[0m ←[32m━━━━━━━━━━━━━━━━━━━━←[0m←[37m←[0m ←[1m0s←[0m 353ms/step - accuracy: 0.6976 - loss: 0.5973
+Epoch 2: val_loss improved from 0.57674 to 0.55590, saving model to weights\best_pure_mold.weights.h5
+←[1m1600/1600←[0m ←[32m━━━━━━━━━━━━━━━━━━━━←[0m←[37m←[0m ←[1m1618s←[0m 1s/step - accuracy: 0.7157 - loss: 0.5950 - val_loss: 0.5559 - learning_rate: 2.0000e-05
+Epoch 3/10
+←[1m1600/1600←[0m ←[32m━━━━━━━━━━━━━━━━━━━━←[0m←[37m←[0m ←[1m0s←[0m 361ms/step - accuracy: 0.7189 - loss: 0.5615
+Epoch 3: val_loss improved from 0.55590 to 0.54584, saving model to weights\best_pure_mold.weights.h5
+←[1m1600/1600←[0m ←[32m━━━━━━━━━━━━━━━━━━━━←[0m←[37m←[0m ←[1m1632s←[0m 1s/step - accuracy: 0.7326 - loss: 0.5396 - val_loss: 0.5458 - learning_rate: 2.0000e-05
+Epoch 4/10
+←[1m1600/1600←[0m ←[32m━━━━━━━━━━━━━━━━━━━━←[0m←[37m←[0m ←[1m0s←[0m 349ms/step - accuracy: 0.7325 - loss: 0.5477
+Epoch 4: val_loss improved from 0.54584 to 0.49669, saving model to weights\best_pure_mold.weights.h5
+←[1m1600/1600←[0m ←[32m━━━━━━━━━━━━━━━━━━━━←[0m←[37m←[0m ←[1m1622s←[0m 1s/step - accuracy: 0.7607 - loss: 0.5362 - val_loss: 0.4967 - learning_rate: 2.0000e-05
+Epoch 5/10
+←[1m1600/1600←[0m ←[32m━━━━━━━━━━━━━━━━━━━━←[0m←[37m←[0m ←[1m0s←[0m 355ms/step - accuracy: 0.7653 - loss: 0.5027
+Epoch 5: val_loss improved from 0.49669 to 0.44960, saving model to weights\best_pure_mold.weights.h5
+←[1m1600/1600←[0m ←[32m━━━━━━━━━━━━━━━━━━━━←[0m←[37m←[0m ←[1m1635s←[0m 1s/step - accuracy: 0.7883 - loss: 0.5080 - val_loss: 0.4496 - learning_rate: 2.0000e-05
+Epoch 6/10
+←[1m1600/1600←[0m ←[32m━━━━━━━━━━━━━━━━━━━━←[0m←[37m←[0m ←[1m0s←[0m 347ms/step - accuracy: 0.7605 - loss: 0.5038
+Epoch 6: val_loss improved from 0.44960 to 0.44832, saving model to weights\best_pure_mold.weights.h5
+←[1m1600/1600←[0m ←[32m━━━━━━━━━━━━━━━━━━━━←[0m←[37m←[0m ←[1m1641s←[0m 1s/step - accuracy: 0.7926 - loss: 0.4965 - val_loss: 0.4483 - learning_rate: 2.0000e-05
+Epoch 7/10
+←[1m1600/1600←[0m ←[32m━━━━━━━━━━━━━━━━━━━━←[0m←[37m←[0m ←[1m0s←[0m 358ms/step - accuracy: 0.7888 - loss: 0.4587
+Epoch 7: val_loss improved from 0.44832 to 0.42202, saving model to weights\best_pure_mold.weights.h5
+←[1m1600/1600←[0m ←[32m━━━━━━━━━━━━━━━━━━━━←[0m←[37m←[0m ←[1m2822s←[0m 2s/step - accuracy: 0.7994 - loss: 0.4499 - val_loss: 0.4220 - learning_rate: 2.0000e-05
+Epoch 8/10
+←[1m1600/1600←[0m ←[32m━━━━━━━━━━━━━━━━━━━━←[0m←[37m←[0m ←[1m0s←[0m 778ms/step - accuracy: 0.7820 - loss: 0.4635
+Epoch 8: val_loss improved from 0.42202 to 0.41249, saving model to weights\best_pure_mold.weights.h5
+←[1m1600/1600←[0m ←[32m━━━━━━━━━━━━━━━━━━━━←[0m←[37m←[0m ←[1m3916s←[0m 2s/step - accuracy: 0.8098 - loss: 0.4477 - val_loss: 0.4125 - learning_rate: 2.0000e-05
+Epoch 9/10
+←[1m1600/1600←[0m ←[32m━━━━━━━━━━━━━━━━━━━━←[0m←[37m←[0m ←[1m0s←[0m 782ms/step - accuracy: 0.7915 - loss: 0.4388
+Epoch 9: val_loss improved from 0.41249 to 0.40231, saving model to weights\best_pure_mold.weights.h5
+←[1m1600/1600←[0m ←[32m━━━━━━━━━━━━━━━━━━━━←[0m←[37m←[0m ←[1m4040s←[0m 3s/step - accuracy: 0.8215 - loss: 0.4383 - val_loss: 0.4023 - learning_rate: 2.0000e-05
+Epoch 10/10
+←[1m1600/1600←[0m ←[32m━━━━━━━━━━━━━━━━━━━━←[0m←[37m←[0m ←[1m0s←[0m 352ms/step - accuracy: 0.8093 - loss: 0.4306
+Epoch 10: val_loss improved from 0.40231 to 0.39818, saving model to weights\best_pure_mold.weights.h5
+←[1m1600/1600←[0m ←[32m━━━━━━━━━━━━━━━━━━━━←[0m←[37m←[0m ←[1m1671s←[0m 1s/step - accuracy: 0.8127 - loss: 0.4293 - val_loss: 0.3982 - learning_rate: 2.0000e-05
+
+✅ [SUCCESS] Quá trình huấn luyện hoàn tất chuẩn đồ án bài báo khoa học!
+🔥 Đang tiến hành dọn dẹp và giải phóng bộ nhớ Train/Val...
+
+🔍 [EVALUATE] Đang đánh giá mô hình trên tập VALIDATION giới hạn (4000 ảnh)...
+
+=================== 📊 VALIDATION REPORT (4000 ảnh) ===================
+              precision    recall  f1-score   support
+
+    Real (0)     0.8760    0.7450    0.8052      2020
+    Fake (1)     0.7743    0.8924    0.8292      1980
+
+    accuracy                         0.8180      4000
+   macro avg     0.8252    0.8187    0.8172      4000
+weighted avg     0.8257    0.8180    0.8171      4000
+
+=======================================================================
+
+🔍 [EVALUATE] Đang đánh giá mô hình trên tập TEST giới hạn (4000 ảnh)...
+
+=================== 📊 CLASSIFICATION REPORT (4000 ảnh) ===================
+              precision    recall  f1-score   support
+
+    Real (0)     0.8826    0.7223    0.7944      2020
+    Fake (1)     0.7610    0.9020    0.8255      1980
+
+    accuracy                         0.8113      4000
+   macro avg     0.8218    0.8121    0.8100      4000
+weighted avg     0.8224    0.8113    0.8098      4000
+
+=================== 🧩 CONFUSION MATRIX ===================
+True Negative (Đoán đúng ảnh thật Real): 1459
+False Positive (Ảnh thật đoán nhầm thành Fake): 561
+False Negative (Ảnh giả đoán nhầm thành Real): 194
+True Positive (Đoán đúng ảnh giả Fake): 1786
+===========================================================

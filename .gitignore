@@ -1,0 +1,25 @@
+# ====================================================================
+# 📦 CHẶN KHỐI LƯỢNG DATASET VÀ CÁC THƯ MỤC NẶNG (DỰA THEO EXPLORER)
+# ====================================================================
+data/
+Data/
+archive/
+logs/
+weights/
+
+# Chặn file nén backup nặng trong thư mục gốc
+code_mold.zip
+
+# ====================================================================
+# 🐍 CHẶN CÁC FILE RÁC HỆ THỐNG VÀ PYTHON RUNTIME
+# ====================================================================
+__pycache__/
+*/__pycache__/*
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+*.pyc
+
+# Bỏ qua cấu hình riêng của môi trường ảo nếu có
+.venv/
+venv/
+env/
